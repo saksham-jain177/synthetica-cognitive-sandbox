@@ -3,7 +3,7 @@
 Same seed => identical action sequence, event order, and final state/axioms
 across two runs. Different seed => divergent trace. All offline.
 """
-from conftest import run_seeded_simulation
+from tests.conftest import run_seeded_simulation
 
 
 def test_same_seed_identical_action_sequence():

@@ -4,7 +4,7 @@ event injection cadence."""
 import pytest
 
 from backend.app.services.synthetica_environment import SyntheticaEnvironment
-from conftest import force_amnesty
+from tests.conftest import force_amnesty
 
 
 def _env():
